@@ -8,4 +8,6 @@ Run the tests: `pip install pytest && pytest -q`. Three tests fail today. See `I
 python -m venv .venv && .venv/bin/pip install pytest && .venv/bin/pytest -q
 python api/jobs.py   # http://localhost:8000/jobs?city=Pune&q=analyst  (add &all=1 to include non-fresher posts)
 ```
+**Live:** https://job-feed-starter-rust-phi.vercel.app/jobs?city=Pune&q=analyst
+
 See `NOTES.md` for what broke and what changed.

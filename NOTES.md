@@ -5,3 +5,4 @@
 - **Threw away / didn't do:** no framework (Flask/FastAPI) since stdlib was enough; no URL-based dedupe (utm params don't matter with the current key); no pagination; skipped the frontend track.
 - **Data issues left as-is:** 18 "Senior Software Engineer" posts are tagged "Fresher" and stay in the feed (rule is experience-based, not title-based); "Navi Mumbai" → "Mumbai" alias kept though it's a separate city.
 - **Limits:** `load()` default path is relative to the working dir; dates are trusted as ISO strings; no input length limits on the endpoint.
+- **Live:** https://job-feed-starter-rust-phi.vercel.app/jobs?city=Pune&q=analyst (Vercel Python function, same `api/jobs.py`).
